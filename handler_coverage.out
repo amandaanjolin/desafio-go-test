@@ -1,0 +1,11 @@
+mode: set
+app/internal/handler/products_default.go:11.74,15.2 1 1
+app/internal/handler/products_default.go:32.50,33.54 1 1
+app/internal/handler/products_default.go:33.54,37.30 2 1
+app/internal/handler/products_default.go:37.30,40.18 3 1
+app/internal/handler/products_default.go:40.18,43.5 2 1
+app/internal/handler/products_default.go:48.3,49.17 2 1
+app/internal/handler/products_default.go:49.17,52.4 2 1
+app/internal/handler/products_default.go:56.3,57.23 2 1
+app/internal/handler/products_default.go:57.23,64.4 1 1
+app/internal/handler/products_default.go:65.3,68.5 1 1
